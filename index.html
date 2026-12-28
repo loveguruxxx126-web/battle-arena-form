@@ -40,8 +40,8 @@ footer{text-align:center;padding:22px;color:#9f8bad;border-top:1px solid #35164e
 <label>Mobile Number</label><input id="mobile" required inputmode="tel" pattern="[0-9]{10}" placeholder="10-digit mobile number">
 <label>Your UPI ID (optional)</label><input id="upi" placeholder="example@upi">
 <label>Payment Transaction ID (after payment)</label><input id="txn" placeholder="Enter transaction/reference ID">
-<p class="hint">UPI QR code can be added here later. This preview does not collect payments or send registrations yet. Do not enter your UPI PIN or OTP.</p>
-<button class="submit" type="submit">➤ Submit Booking</button><div id="notice">Your details are ready in this demo. Live submission will work after connecting the secure backend.</div>
+<p class="hint">UPI QR code can be added here later. Do not enter your UPI PIN or OTP. After submitting, your registration details will be copied and the WhatsApp group will open; paste the message there to share it with the group.</p>
+<button class="submit" type="submit">➤ Submit Booking</button><div id="notice" role="status">Registration details copied. Paste the message in the WhatsApp group and tap Send.</div>
 </form></section>
 </main>
 <section class="telegram"><div><h2>▶ Watch BATTLE GRENA on YouTube</h2><p>Visit Guru Gamer Official for live streams, match coverage and tournament videos.</p></div><a class="btn" style="background:linear-gradient(90deg,#c90000,#ff3434)" href="https://www.youtube.com/@gurugamerofficial4538" target="_blank" rel="noopener">▶ YouTube Channel / Live</a></section>
@@ -49,6 +49,44 @@ footer{text-align:center;padding:22px;color:#9f8bad;border-top:1px solid #35164e
 <footer>© 2026 BATTLE GRENA • Community Tournament Platform<br>Fan-made tournament page; not affiliated with Garena.</footer>
 <script>
 document.querySelectorAll('.mode').forEach(el=>el.addEventListener('click',()=>{document.querySelectorAll('.mode').forEach(x=>x.classList.remove('active'));el.classList.add('active');document.getElementById('mode').value=el.dataset.mode;}));
-document.getElementById('booking').addEventListener('submit',e=>{e.preventDefault();document.getElementById('notice').style.display='block';});
-</script><section class="telegram"><div><h2>🌐 Connect with BATTLE GRENA</h2><p>Join our community, follow updates and never miss a tournament.</p></div><div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn" style="background:#168bd2" href="https://t.me/freefiretorunamet" target="_blank" rel="noopener">✈ Telegram</a><a class="btn" style="background:#168b49" href="https://chat.whatsapp.com/G4OT3LHcvbF2JfjXa2enKv?s=cl&amp;p=i&amp;mlu=4&amp;ilr=4&amp;iam=2" target="_blank" rel="noopener">● WhatsApp Group</a><a class="btn" style="background:linear-gradient(90deg,#833ab4,#fd1d1d,#fcb045)" href="https://www.instagram.com/ff_xman_07?knvt=eDFqeDVyY3Vkc3k3" target="_blank" rel="noopener">◎ Instagram</a><a class="btn" style="background:#1877f2" href="https://www.facebook.com/profile.php?id=61598284435982&amp;mibextid=wwXIfr" target="_blank" rel="noopener">f Facebook</a></div></section>
+const whatsappGroupLink = "https://chat.whatsapp.com/JwzzRX7pgLaL4UJdriciTE?s=cl&p=i&mlu=4&ilr=4&iam=2";
+document.getElementById('booking').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const message = [
+    "♛ BATTLE GRENA - NEW TOURNAMENT REGISTRATION",
+    "Tournament Mode: " + document.getElementById('mode').value,
+    "Player Name: " + document.getElementById('player').value.trim(),
+    "Free Fire UID: " + document.getElementById('uid').value.trim(),
+    "Mobile Number: " + document.getElementById('mobile').value.trim(),
+    "UPI ID: " + (document.getElementById('upi').value.trim() || "Not provided"),
+    "Payment Transaction ID: " + (document.getElementById('txn').value.trim() || "Not provided")
+  ].join("\\n");
+  // Open the group from the user's submit action; WhatsApp does not allow websites
+  // to post directly into a group using an invite link.
+  window.open(whatsappGroupLink, "_blank", "noopener");
+  let copied = false;
+  try {
+    if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(message);
+      copied = true;
+    }
+  } catch (err) {}
+  if (!copied) {
+    const temp = document.createElement("textarea");
+    temp.value = message;
+    temp.setAttribute("readonly", "");
+    temp.style.position = "fixed";
+    temp.style.opacity = "0";
+    document.body.appendChild(temp);
+    temp.select();
+    try { copied = document.execCommand("copy"); } catch (err) {}
+    temp.remove();
+  }
+  const notice = document.getElementById('notice');
+  notice.textContent = copied
+    ? "Registration details copied! WhatsApp group opened. Paste the message in the group and tap Send."
+    : "WhatsApp group opened. Copy your registration details from the form and paste them in the group.";
+  notice.style.display = 'block';
+});
+</script><section class="telegram"><div><h2>🌐 Connect with BATTLE GRENA</h2><p>Join our community, follow updates and never miss a tournament.</p></div><div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn" style="background:#168bd2" href="https://t.me/freefiretorunamet" target="_blank" rel="noopener">✈ Telegram</a><a class="btn" style="background:#168b49" href="https://chat.whatsapp.com/JwzzRX7pgLaL4UJdriciTE?s=cl&amp;p=i&amp;mlu=4&amp;ilr=4&amp;iam=2" target="_blank" rel="noopener">● WhatsApp Group</a><a class="btn" style="background:linear-gradient(90deg,#833ab4,#fd1d1d,#fcb045)" href="https://www.instagram.com/ff_xman_07?knvt=eDFqeDVyY3Vkc3k3" target="_blank" rel="noopener">◎ Instagram</a><a class="btn" style="background:#1877f2" href="https://www.facebook.com/profile.php?id=61598284435982&amp;mibextid=wwXIfr" target="_blank" rel="noopener">f Facebook</a></div></section>
 </body></html>
