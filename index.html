@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BATTLE GRENA | Free Fire Tournament</title>
+<meta name="theme-color" content="#10051e">
+<style>
+:root{--bg:#090511;--panel:#140a24;--purple:#8b19ff;--gold:#ffc400;--muted:#c8b9da;--line:#54208a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% 0,#291044 0,#090511 48%);color:#fff;font-family:Arial,Helvetica,sans-serif}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 5%;border-bottom:1px solid #4b1978;background:#090511eF;position:sticky;top:0;z-index:3}
+.brand{font-weight:900;letter-spacing:1px;font-size:22px}.brand b{color:var(--gold)}nav{display:flex;gap:18px;align-items:center}nav a{color:#eee;text-decoration:none;font-size:14px}.btn{display:inline-block;border:0;border-radius:12px;padding:13px 20px;font-weight:900;text-decoration:none;cursor:pointer;background:linear-gradient(90deg,#7b00ed,#b000ff);color:white}
+.hero{max-width:1200px;margin:20px auto 0;padding:0 16px}.hero img{width:100%;display:block;border:1px solid #7021ad;border-radius:18px;box-shadow:0 0 30px #7900c955}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:14px auto;max-width:1200px;padding:0 16px}.stat,.panel,.feature{background:linear-gradient(145deg,#1b0c2d,#0c0715);border:1px solid var(--line);border-radius:14px;padding:16px}.stat strong{display:block;color:var(--gold);margin-top:6px}
+main{max-width:1200px;margin:18px auto;padding:0 16px;display:grid;grid-template-columns:1.2fr .8fr;gap:16px}.panel h2{margin:0 0 14px;color:var(--gold)}.about p{line-height:1.6;color:var(--muted)}.features{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}.feature{text-align:center;font-weight:bold;color:#eee}.feature span{display:block;font-size:25px;margin-bottom:8px}
+.rules{margin-top:14px}.rules li{margin:10px 0;color:var(--muted)}.prize{background:linear-gradient(120deg,#24102c,#100719);border:1px solid #b17b00;border-radius:14px;padding:18px;margin-top:14px}.prize strong{font-size:27px;color:var(--gold)}
+form{display:grid;gap:11px}label{font-size:13px;color:#d9c9e8}input,select{width:100%;padding:14px;border:1px solid #623092;border-radius:10px;background:#090511;color:white;font-size:15px;outline:none}input:focus,select:focus{border-color:var(--gold)}.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.mode{padding:12px 5px;border:1px solid #6926a4;border-radius:10px;text-align:center;cursor:pointer;font-weight:bold}.mode.active{background:#7e13d5;border-color:var(--gold);color:white}.hint{font-size:12px;color:#bba9cf;line-height:1.5}.submit{background:linear-gradient(90deg,#ffb900,#ffdf28);color:#1b0d00;font-size:16px;padding:15px;border:0;border-radius:12px;font-weight:900;cursor:pointer}
+.telegram{margin:0 auto 24px;max-width:1168px;padding:20px 16px;border:1px solid var(--line);border-radius:14px;background:#130a21;display:flex;align-items:center;justify-content:space-between;gap:16px}.telegram h2{color:var(--gold);margin:0 0 6px}.telegram p{color:var(--muted);margin:0}
+footer{text-align:center;padding:22px;color:#9f8bad;border-top:1px solid #35164e;font-size:13px}
+#notice{display:none;padding:12px;border-radius:10px;background:#17351f;color:#baf5c7}
+@media(max-width:800px){nav{display:none}.stats{grid-template-columns:repeat(2,1fr)}main{grid-template-columns:1fr}.features{grid-template-columns:repeat(2,1fr)}.telegram{align-items:flex-start;flex-direction:column}}
+</style></head>
+<body>
+<header><div class="brand">♛ <b>BATTLE</b> GRENA</div><nav><a href="#home">Home</a><a href="#tournaments">Tournaments</a><a href="#register">Register</a><a href="#rules">Rules</a></nav><a class="btn" href="https://t.me/freefiretorunamet" target="_blank">✈ Join Telegram</a></header>
+<section class="hero" id="home"><img src="battle-grena-banner.png" alt="BATTLE GRENA Free Fire tournament gaming banner"></section>
+<section class="stats" id="tournaments">
+<div class="stat">🎮 Game Mode<strong>BR &amp; CS</strong></div><div class="stat">👥 Team Type<strong>Solo / Duo / Squad</strong></div><div class="stat">🪙 Entry Fee<strong>₹10–₹20</strong></div><div class="stat">🏆 Prize Pool<strong>₹500–₹1,000</strong></div><div class="stat">📅 Start Date<strong>Coming Soon</strong></div>
+</section>
+<main>
+<section>
+<div class="panel about"><h2>♛ About Tournament</h2><p>Welcome to BATTLE GRENA! Join exciting Free Fire community tournaments, show your skills, compete fairly and play for prizes. Select your mode and submit your registration details.</p></div>
+<div class="features"><div class="feature"><span>⚡</span>Live Matches</div><div class="feature"><span>🎁</span>Prize Rewards</div><div class="feature"><span>🛡️</span>Fair Play</div><div class="feature"><span>🎧</span>Player Support</div></div>
+<div class="panel rules" id="rules"><h2>📜 Tournament Rules</h2><ul><li>Enter the correct in-game UID and player name.</li><li>Use only your own payment details.</li><li>No hacks, cheats or unfair play.</li><li>Room details are shared only after payment verification.</li><li>Follow the official Telegram channel for match updates.</li></ul></div>
+<div class="prize"><h2>🏆 Prize Pool</h2><strong>₹500 – ₹1,000</strong><p class="hint">Final prize and entry fee will be announced in the tournament post.</p></div>
+</section>
+<section class="panel" id="register"><h2>♛ Register Now</h2>
+<form id="booking">
+<label>Select Tournament Mode</label><div class="modes"><div class="mode active" data-mode="Solo">SOLO</div><div class="mode" data-mode="Duo">DUO</div><div class="mode" data-mode="Squad">SQUAD</div></div><input type="hidden" id="mode" value="Solo">
+<label>Player Name</label><input id="player" required placeholder="Enter your player name">
+<label>Free Fire UID</label><input id="uid" required inputmode="numeric" placeholder="Enter your Free Fire UID">
+<label>Mobile Number</label><input id="mobile" required inputmode="tel" pattern="[0-9]{10}" placeholder="10-digit mobile number">
+<label>Your UPI ID (optional)</label><input id="upi" placeholder="example@upi">
+<label>Payment Transaction ID (after payment)</label><input id="txn" placeholder="Enter transaction/reference ID">
+<p class="hint">UPI QR code can be added here later. This preview does not collect payments or send registrations yet. Do not enter your UPI PIN or OTP.</p>
+<button class="submit" type="submit">➤ Submit Booking</button><div id="notice">Your details are ready in this demo. Live submission will work after connecting the secure backend.</div>
+</form></section>
+</main>
+<section class="telegram"><div><h2>▶ Watch BATTLE GRENA on YouTube</h2><p>Visit Guru Gamer Official for live streams, match coverage and tournament videos.</p></div><a class="btn" style="background:linear-gradient(90deg,#c90000,#ff3434)" href="https://www.youtube.com/@gurugamerofficial4538" target="_blank" rel="noopener">▶ YouTube Channel / Live</a></section>
+<section class="telegram"><div><h2>Join BATTLE GRENA Telegram Channel</h2><p>Get tournament announcements, registration updates and match information.</p></div><a class="btn" href="https://t.me/freefiretorunamet" target="_blank">Join Channel</a></section>
+<footer>© 2026 BATTLE GRENA • Community Tournament Platform<br>Fan-made tournament page; not affiliated with Garena.</footer>
+<script>
+document.querySelectorAll('.mode').forEach(el=>el.addEventListener('click',()=>{document.querySelectorAll('.mode').forEach(x=>x.classList.remove('active'));el.classList.add('active');document.getElementById('mode').value=el.dataset.mode;}));
+document.getElementById('booking').addEventListener('submit',e=>{e.preventDefault();document.getElementById('notice').style.display='block';});
+</script><section class="telegram"><div><h2>🌐 Connect with BATTLE GRENA</h2><p>Join our community, follow updates and never miss a tournament.</p></div><div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn" style="background:#168bd2" href="https://t.me/freefiretorunamet" target="_blank" rel="noopener">✈ Telegram</a><a class="btn" style="background:#168b49" href="https://chat.whatsapp.com/G4OT3LHcvbF2JfjXa2enKv?s=cl&amp;p=i&amp;mlu=4&amp;ilr=4&amp;iam=2" target="_blank" rel="noopener">● WhatsApp Group</a><a class="btn" style="background:linear-gradient(90deg,#833ab4,#fd1d1d,#fcb045)" href="https://www.instagram.com/ff_xman_07?knvt=eDFqeDVyY3Vkc3k3" target="_blank" rel="noopener">◎ Instagram</a><a class="btn" style="background:#1877f2" href="https://www.facebook.com/profile.php?id=61598284435982&amp;mibextid=wwXIfr" target="_blank" rel="noopener">f Facebook</a></div></section>
+</body></html>
