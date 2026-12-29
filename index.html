@@ -29,7 +29,7 @@ footer{text-align:center;padding:22px;color:#9f8bad;border-top:1px solid #35164e
 <section>
 <div class="panel about"><h2>♛ About Tournament</h2><p>Welcome to BATTLE GRENA! Join exciting Free Fire community tournaments, show your skills, compete fairly and play for prizes. Select your mode and submit your registration details.</p></div>
 <div class="features"><div class="feature"><span>⚡</span>Live Matches</div><div class="feature"><span>🎁</span>Prize Rewards</div><div class="feature"><span>🛡️</span>Fair Play</div><div class="feature"><span>🎧</span>Player Support</div></div>
-<div class="panel rules" id="rules"><h2>📜 Tournament Rules</h2><ul><li>Enter the correct in-game UID and player name.</li><li>Enter your correct player details during registration.</li><li>No hacks, cheats or unfair play.</li><li>Room details will be shared through official tournament updates.</li><li>Follow the official Telegram channel for match updates.</li></ul></div>
+<div class="panel rules" id="rules"><h2>📜 Tournament Rules</h2><ul><li>Enter your correct player name and registration details.</li><li>Enter a valid UPI ID for your registration.</li><li>No hacks, cheats or unfair play.</li><li>Follow official tournament updates for room details.</li><li>Follow the official Telegram channel for match updates.</li></ul></div>
 <div class="prize"><h2>🏆 Prize Pool</h2><strong>₹500 – ₹1,000</strong><p class="hint">Final prize and entry fee will be announced in the tournament post.</p></div>
 </section>
 <section class="panel" id="register"><h2>♛ Register Now</h2>
@@ -37,9 +37,9 @@ footer{text-align:center;padding:22px;color:#9f8bad;border-top:1px solid #35164e
 <label>Select Tournament Mode</label><div class="modes"><div class="mode active" data-mode="Solo">SOLO</div><div class="mode" data-mode="Duo">DUO</div><div class="mode" data-mode="Squad">SQUAD</div></div><input type="hidden" id="mode" value="Solo">
 <label>Player Name</label><input id="player" required maxlength="60" placeholder="Enter your player name">
 <label>Mobile Number</label><input id="mobile" required inputmode="numeric" type="tel" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number">
-<label>Player Payment UPI ID</label><input id="playerupi" required inputmode="email" maxlength="100" placeholder="Enter your payment UPI ID">
-<p class="hint">Submit karne par registration details WhatsApp mein ready hongi. WhatsApp Group select karke Send dabayein. Apna UPI PIN ya OTP kabhi share na karein.</p>
-<button class="submit" type="submit">➤ Submit Booking to WhatsApp</button><div id="notice" role="status">WhatsApp khul raha hai. Group select karke Send dabayein.</div>
+<label>Player Payment UPI ID</label><input id="playerupi" required maxlength="100" placeholder="Enter your payment UPI ID">
+<p class="hint">Submit karne par WhatsApp mein aapke registration details bhejne ke liye aapke number par chat khulegi. Apna BATTLE GRENA group chun kar Send dabayein. UPI PIN ya OTP kabhi share na karein.</p>
+<button class="submit" type="submit">➤ Submit Booking to WhatsApp</button><div id="notice" role="status">WhatsApp khul gaya hai. Apna BATTLE GRENA group select karke Send dabayein.</div>
 </form></section>
 </main>
 <section class="telegram"><div><h2>▶ Watch BATTLE GRENA on YouTube</h2><p>Visit Guru Gamer Official for live streams, match coverage and tournament videos.</p></div><a class="btn" style="background:linear-gradient(90deg,#c90000,#ff3434)" href="https://www.youtube.com/@gurugamerofficial4538" target="_blank" rel="noopener">▶ YouTube Channel / Live</a></section>
@@ -53,14 +53,13 @@ document.getElementById('booking').addEventListener('submit',e=>{
  const mobile=document.getElementById('mobile').value.trim();
  const playerupi=document.getElementById('playerupi').value.trim();
  const mode=document.getElementById('mode').value;
- const message='BATTLE GRENA - New Tournament Registration\\n' +
+ const message='BATTLE GRENA - New Registration\\n' +
    'Tournament Mode: '+mode+'\\n' +
    'Player Name: '+player+'\\n' +
    'Mobile Number: '+mobile+'\\n' +
-   'Player Payment UPI ID: '+playerupi+'\\n\\n' +
-   'Please verify my registration.';
+   'Player Payment UPI ID: '+playerupi;
  document.getElementById('notice').style.display='block';
- window.open('https://wa.me/?text='+encodeURIComponent(message),'_blank','noopener');
+ window.open('https://wa.me/918177937063?text='+encodeURIComponent(message),'_blank');
 });
 </script><section class="telegram"><div><h2>🌐 Connect with BATTLE GRENA</h2><p>Join our community, follow updates and never miss a tournament.</p></div><div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn" style="background:#168bd2" href="https://t.me/freefiretorunamet" target="_blank" rel="noopener">✈ Telegram</a><a class="btn" style="background:#168b49" href="https://chat.whatsapp.com/JwzzRX7pgLaL4UJdriciTE?s=cl&amp;p=i&amp;mlu=4&amp;ilr=4&amp;iam=2" target="_blank" rel="noopener">● WhatsApp Group</a><a class="btn" style="background:linear-gradient(90deg,#833ab4,#fd1d1d,#fcb045)" href="https://www.instagram.com/ff_xman_07?knvt=eDFqeDVyY3Vkc3k3" target="_blank" rel="noopener">◎ Instagram</a><a class="btn" style="background:#1877f2" href="https://www.facebook.com/profile.php?id=61598284435982&amp;mibextid=wwXIfr" target="_blank" rel="noopener">f Facebook</a></div></section>
 </body></html>
