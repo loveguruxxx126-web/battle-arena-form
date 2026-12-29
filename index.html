@@ -36,6 +36,7 @@ form{display:grid;gap:11px}label{font-size:13px;color:#d9c9e8}input,select{width
 <section class="panel" id="register"><h2>♛ Register Now</h2>
 <form id="booking">
 <label for="player">Player Name</label><input id="player" required maxlength="60" placeholder="Enter your player name">
+<label for="ffid">Free Fire ID</label><input id="ffid" required inputmode="numeric" type="text" pattern="[0-9]{6,15}" maxlength="15" placeholder="Enter your Free Fire UID">
 <label for="mobile">Mobile Number</label><input id="mobile" required inputmode="numeric" type="tel" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number">
 <label>Select Game Mode</label><div class="modes" id="gameModes"><div class="mode active" data-game="Bermuda">BERMUDA</div><div class="mode" data-game="Clash Squad">CLASH SQUAD</div></div><input type="hidden" id="game" value="Bermuda">
 <label>Select Category</label><div class="modes" id="categories"><div class="mode active" data-category="Solo">SOLO</div><div class="mode" data-category="Duo">DUO</div><div class="mode" data-category="Squad">SQUAD</div></div><input type="hidden" id="category" value="Solo">
@@ -73,11 +74,12 @@ updateFees();
 document.getElementById('booking').addEventListener('submit',e=>{
  e.preventDefault();
  const player=document.getElementById('player').value.trim();
+ const ffid=document.getElementById('ffid').value.trim();
  const mobile=document.getElementById('mobile').value.trim();
  const game=document.getElementById('game').value;
  const category=document.getElementById('category').value;
  const fee=document.getElementById('fee').value;
- const message='BATTLE GRENA - New Registration\\n'+'Player Name: '+player+'\\n'+'Mobile Number: '+mobile+'\\n'+'Game Mode: '+game+'\\n'+'Category: '+category+'\\n'+'Entry Fee: '+fee;
+ const message='BATTLE GRENA - New Registration\\n'+'Player Name: '+player+'\\n'+'Free Fire ID: '+ffid+'\\n'+'Mobile Number: '+mobile+'\\n'+'Game Mode: '+game+'\\n'+'Category: '+category+'\\n'+'Entry Fee: '+fee;
  document.getElementById('notice').style.display='block';
  window.open('https://wa.me/918177937063?text='+encodeURIComponent(message),'_blank');
 });
