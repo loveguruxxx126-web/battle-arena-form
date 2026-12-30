@@ -9,9 +9,9 @@
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% 0,#291044 0,#090511 48%);color:#fff;font-family:Arial,Helvetica,sans-serif}
 header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 5%;border-bottom:1px solid #4b1978;background:#090511eF;position:sticky;top:0;z-index:3}
 .brand{font-weight:900;letter-spacing:1px;font-size:22px}.brand b{color:var(--gold)}nav{display:flex;gap:18px;align-items:center}nav a{color:#eee;text-decoration:none;font-size:14px}.btn{display:inline-block;border:0;border-radius:12px;padding:13px 20px;font-weight:900;text-decoration:none;cursor:pointer;background:linear-gradient(90deg,#7b00ed,#b000ff);color:white}
-.hero{max-width:1200px;margin:12px auto 0;padding:0 16px}.hero img{width:100%;display:block;max-height:360px;object-fit:cover;object-position:center;border:1px solid #7021ad;border-radius:18px;box-shadow:0 0 30px #7900c955}
-.view-section{display:none!important}.view-section.is-open{display:block!important}footer{display:none}footer.is-open{display:block}.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:14px auto;max-width:1200px;padding:0 16px}.stat,.panel,.feature{background:linear-gradient(145deg,#1b0c2d,#0c0715);border:1px solid var(--line);border-radius:14px;padding:16px}.stat strong{display:block;color:var(--gold);margin-top:6px}
-main{max-width:1200px;margin:18px auto;padding:0 16px;display:grid;grid-template-columns:1fr 1fr;gap:16px}.panel h2{margin:0 0 14px;color:var(--gold)}.about p{line-height:1.6;color:var(--muted)}.features{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}.feature{text-align:center;font-weight:bold;color:#eee;text-decoration:none;display:block;cursor:pointer;transition:transform .15s,border-color .15s}.feature:hover,.feature:focus-visible{border-color:var(--gold);transform:translateY(-2px);outline:none}.feature span{display:block;font-size:25px;margin-bottom:8px}
+.hero{max-width:1200px;margin:20px auto 0;padding:0 16px}.hero img{width:100%;display:block;border:1px solid #7021ad;border-radius:18px;box-shadow:0 0 30px #7900c955}
+.stats{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:14px auto;max-width:1200px;padding:0 16px}.stat,.panel,.feature{background:linear-gradient(145deg,#1b0c2d,#0c0715);border:1px solid var(--line);border-radius:14px;padding:16px}.stat strong{display:block;color:var(--gold);margin-top:6px}
+main{max-width:1200px;margin:18px auto;padding:0 16px;display:grid;grid-template-columns:1.2fr .8fr;gap:16px}.panel h2{margin:0 0 14px;color:var(--gold)}.about p{line-height:1.6;color:var(--muted)}.features{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}.feature{text-align:center;font-weight:bold;color:#eee;text-decoration:none;display:block;cursor:pointer;transition:transform .15s,border-color .15s}.feature:hover,.feature:focus-visible{border-color:var(--gold);transform:translateY(-2px);outline:none}.feature span{display:block;font-size:25px;margin-bottom:8px}
 .rules{margin-top:14px}.rules li{margin:10px 0;color:var(--muted)}.prize{background:linear-gradient(120deg,#24102c,#100719);border:1px solid #b17b00;border-radius:14px;padding:18px;margin-top:14px}.prize strong{font-size:27px;color:var(--gold)}
 form{display:grid;gap:11px}.fee-options{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .fee-choice{position:relative;display:flex;align-items:center;justify-content:center;gap:8px;padding:15px 8px;border:2px solid #623092;border-radius:12px;background:#090511;color:#fff;font-size:18px;font-weight:900;cursor:pointer}
@@ -29,9 +29,20 @@ form{display:grid;gap:11px}.fee-options{display:grid;grid-template-columns:repea
 @media(max-width:800px){nav{display:none}.stats{grid-template-columns:repeat(2,1fr)}main{grid-template-columns:1fr}.features{grid-template-columns:repeat(2,1fr)}.community{align-items:flex-start;flex-direction:column}.prize-list{grid-template-columns:1fr}}
 </style></head>
 <body>
-<header><div class="brand">♛ <b>BATTLE</b> GRENA</div><nav><a href="#home">Home</a><a href="#tournaments">Tournaments</a><a href="#register">Register</a><a href="#rules">Tournament Rules</a></nav><a class="btn" href="#whatsapp">● Join WhatsApp</a></header>
-<section class="hero" id="home"><img src="battle-grena-hero.png" alt="BATTLE GRENA Free Fire tournament gaming banner"></section>
-<section class="panel rules view-section" id="rules" style="max-width:1168px;margin:14px auto;padding:18px">
+<header><div class="brand">♛ <b>BATTLE</b> GRENA</div><nav><a href="#home">Home</a><a href="#tournaments">Tournaments</a><a href="#register">Register</a><a href="#prize-details">Prize Pool</a><a href="#rules">Rules</a></nav><a class="btn" href="https://chat.whatsapp.com/G4OT3LHcvbF2JfjXa2enKv?s=cl&amp;p=i&amp;mlu=4&amp;ilr=4&amp;iam=2" target="_blank" rel="noopener">● Join WhatsApp</a></header>
+<section class="hero" id="home"><img src="battle-grena-banner.png" alt="BATTLE GRENA Free Fire tournament gaming banner"></section>
+<section class="stats" id="tournaments">
+<div class="stat">🎮 Game Mode<strong>BR &amp; CS</strong></div><div class="stat">👥 Team Type<strong>Solo / Duo / Squad</strong></div><div class="stat">🪙 Entry Fee<strong>₹10–₹100</strong></div><div class="stat"><a class="section-link" href="#prize-details">🏆 Prize Pool<strong>View Prize Details ↗</strong></a></div><div class="stat">📅 Tournament<strong>Daily</strong></div><button class="stat" id="showRulesBtn" type="button" style="color:#eee;font:inherit;text-align:left;cursor:pointer">📜 Tournament Rules<strong>View Rules ↗</strong></button>
+</section>
+<main>
+<section>
+<div class="features">
+<a class="feature" href="https://www.youtube.com/@gurugamerofficial4538" target="_blank" rel="noopener"><span>⚡</span>Live Matches</a>
+<a class="feature" href="https://www.instagram.com/ff_xman_07?knvt=eDFqeDVyY3Vkc3k3" target="_blank" rel="noopener"><span>🎁</span>Instagram</a>
+<a class="feature" href="https://www.facebook.com/profile.php?id=61598284435982&amp;mibextid=wwXIfr" target="_blank" rel="noopener"><span>🛡️</span>Facebook</a>
+<a class="feature" href="https://chat.whatsapp.com/G4OT3LHcvbF2JfjXa2enKv?s=cl&amp;p=i&amp;mlu=4&amp;ilr=4&amp;iam=2" target="_blank" rel="noopener"><span>🎧</span>WhatsApp Group</a>
+</div>
+<div class="panel rules" id="rules" hidden>
 <h2>📜 टूर्नामेंट के नियम</h2>
 <ol class="tournament-rules" style="margin:0;padding-left:24px;line-height:1.85;color:#eee">
 <li>रजिस्ट्रेशन करते समय खिलाड़ी अपना सही नाम और चालू मोबाइल नंबर दर्ज करें।</li>
@@ -55,17 +66,6 @@ form{display:grid;gap:11px}.fee-options{display:grid;grid-template-columns:repea
 <p style="line-height:1.7;color:#f0dce2;margin:12px 0"><strong>आयोजक का निर्णय अंतिम होगा।</strong></p>
 <strong style="display:block;text-align:center;color:#ff465f;letter-spacing:1px;background:#3a0b18;border:1px solid #ff334f;border-radius:8px;padding:9px;margin-top:12px">🚫 FAIR PLAY • NO HACK • NO CHEATING</strong>
 </div>
-</section>
-<section class="stats view-section" id="tournaments">
-<div class="stat">🎮 Game Mode<strong>BR &amp; CS</strong></div><div class="stat">👥 Team Type<strong>Solo / Duo / Squad</strong></div><div class="stat">🪙 Entry Fee<strong>₹10–₹100</strong></div><div class="stat">📅 Tournament<strong>Daily</strong></div><a class="stat section-link" href="#rules">📜 Tournament Rules<strong>Read All Rules ↗</strong></a>
-</section>
-<main class="view-section" id="register">
-<section>
-<div class="features">
-<a class="feature" href="https://www.youtube.com/@gurugamerofficial4538" target="_blank" rel="noopener"><span>⚡</span>Live Matches</a>
-<a class="feature" href="https://www.instagram.com/ff_xman_07?knvt=eDFqeDVyY3Vkc3k3" target="_blank" rel="noopener"><span>🎁</span>Instagram</a>
-<a class="feature" href="https://www.facebook.com/profile.php?id=61598284435982&amp;mibextid=wwXIfr" target="_blank" rel="noopener"><span>🛡️</span>Facebook</a>
-<a class="feature" href="https://chat.whatsapp.com/G4OT3LHcvbF2JfjXa2enKv?s=cl&amp;p=i&amp;mlu=4&amp;ilr=4&amp;iam=2" target="_blank" rel="noopener"><span>🎧</span>WhatsApp Group</a>
 </div>
 </section>
 <section class="panel" id="register"><h2>♛ Register Now</h2>
@@ -85,52 +85,38 @@ form{display:grid;gap:11px}.fee-options{display:grid;grid-template-columns:repea
 </form>
 </section>
 </main>
-
-<section class="community view-section" id="whatsapp"><div><h2>● Join BATTLE GRENA WhatsApp Group</h2><p>Get tournament announcements, registration updates and match information.</p><p style="margin:8px 0 0;color:#ffc400;font-weight:800">WhatsApp Number: +91 89722 27061</p></div><a class="btn" href="https://chat.whatsapp.com/G4OT3LHcvbF2JfjXa2enKv?s=cl&amp;p=i&amp;mlu=4&amp;ilr=4&amp;iam=2" target="_blank" rel="noopener">Join WhatsApp Group</a></section>
-<section class="community view-section" id="youtube"><div><h2>▶ Watch BATTLE GRENA on YouTube</h2><p>Visit Guru Gamer Official for live streams, match coverage and tournament videos.</p></div><a class="btn" style="background:linear-gradient(90deg,#c90000,#ff3434)" href="https://www.youtube.com/@gurugamerofficial4538" target="_blank" rel="noopener">▶ YouTube Channel / Live</a></section>
-<section class="community view-section" id="social"><div><h2>🌐 Connect with BATTLE GRENA</h2><p>Follow tournament updates and community news.</p></div><div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn" style="background:linear-gradient(90deg,#833ab4,#fd1d1d,#fcb045)" href="https://www.instagram.com/ff_xman_07?knvt=eDFqeDVyY3Vkc3k3" target="_blank" rel="noopener">◎ Instagram</a><a class="btn" style="background:#1877f2" href="https://www.facebook.com/profile.php?id=61598284435982&amp;mibextid=wwXIfr" target="_blank" rel="noopener">f Facebook</a></div></section>
+<section class="panel" id="prize-details" style="max-width:1168px;margin:0 auto 24px">
+<h2>🏆 PRIZE POOL DETAILS</h2>
+<p class="hint" style="font-size:14px;margin:0 0 10px"><b>🪂 BERMUDA – WINNING PRIZE POOL</b> • SOLO / DUO / SQUAD</p>
+<div class="more-content" id="prizeMore">
+<div class="prize-list">
+<div class="prize-card"><h3>🪂 BERMUDA – WINNING PRIZE POOL</h3><p class="hint"><b>SOLO / DUO / SQUAD</b></p><table><tr><th>Position</th><th>Winning Prize</th></tr><tr><td>🥇 1st Prize</td><td>₹855</td></tr><tr><td>🥈 2nd Prize</td><td>₹513</td></tr><tr><td>🥉 3rd Prize</td><td>₹342</td></tr><tr class="total"><td>Total Prize</td><td>₹1,710</td></tr></table><p class="hint">सूचना: हर Kill पर ₹10 एक्स्ट्रा रिवॉर्ड मिलेगा।</p></div>
+<div class="prize-card"><h3>🪂 BERMUDA SOLO – WINNING PRIZE POOL</h3><p class="hint"><b>ENTRY FEE: ₹10</b></p><table><tr><th>Position</th><th>Winning Prize</th></tr><tr><td>🥇 1st Prize</td><td>₹200</td></tr><tr><td>🥈 2nd Prize</td><td>₹120</td></tr><tr><td>🥉 3rd Prize</td><td>₹80</td></tr><tr class="total"><td>Total Prize</td><td>₹400</td></tr></table></div>
+<div class="prize-card"><h3>⚔️ CLASH SQUAD – WINNING PRIZE POOL</h3><p class="hint"><b>SOLO / DUO / SQUAD</b></p><table><tr><th>Entry Fee</th><th>Winning Prize</th></tr><tr><td>₹50</td><td>₹90</td></tr><tr><td>₹100</td><td>₹190</td></tr></table></div>
+</div>
+</div></section>
+<section class="community"><div><h2>● Join BATTLE GRENA WhatsApp Group</h2><p>Get tournament announcements, registration updates and match information.</p><p style="margin:8px 0 0;color:#ffc400;font-weight:800">WhatsApp Number: +91 89722 27061</p></div><a class="btn" href="https://chat.whatsapp.com/G4OT3LHcvbF2JfjXa2enKv?s=cl&amp;p=i&amp;mlu=4&amp;ilr=4&amp;iam=2" target="_blank" rel="noopener">Join WhatsApp Group</a></section>
+<section class="community"><div><h2>▶ Watch BATTLE GRENA on YouTube</h2><p>Visit Guru Gamer Official for live streams, match coverage and tournament videos.</p></div><a class="btn" style="background:linear-gradient(90deg,#c90000,#ff3434)" href="https://www.youtube.com/@gurugamerofficial4538" target="_blank" rel="noopener">▶ YouTube Channel / Live</a></section>
+<section class="community"><div><h2>🌐 Connect with BATTLE GRENA</h2><p>Follow tournament updates and community news.</p></div><div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn" style="background:linear-gradient(90deg,#833ab4,#fd1d1d,#fcb045)" href="https://www.instagram.com/ff_xman_07?knvt=eDFqeDVyY3Vkc3k3" target="_blank" rel="noopener">◎ Instagram</a><a class="btn" style="background:#1877f2" href="https://www.facebook.com/profile.php?id=61598284435982&amp;mibextid=wwXIfr" target="_blank" rel="noopener">f Facebook</a></div></section>
 <footer>© 2026 BATTLE GRENA • Community Tournament Platform<br>Fan-made tournament page; not affiliated with Garena.</footer>
 
-
 <script>
-function showView(id){
- document.querySelectorAll('.view-section').forEach(section=>section.classList.remove('is-open'));
- const footer=document.querySelector('footer');
- if(footer) footer.classList.remove('is-open');
- if(id && id!=='home'){
-   const target=document.getElementById(id);
-   if(target) target.classList.add('is-open');
-   if(id==='social' || id==='youtube' || id==='whatsapp'){
-     if(footer) footer.classList.add('is-open');
-   }
-   if(target) target.scrollIntoView({behavior:'smooth',block:'start'});
- } else {
-   window.scrollTo({top:0,behavior:'smooth'});
- }
-}
-document.querySelectorAll('a[href^="#"]').forEach(link=>{
- link.addEventListener('click',event=>{
-   const id=link.getAttribute('href').slice(1);
-   if(!document.getElementById(id) && id!=='home') return;
-   event.preventDefault();
-   showView(id);
- });
+const showRulesBtn=document.getElementById('showRulesBtn');
+const rulesPanel=document.getElementById('rules');
+showRulesBtn.addEventListener('click',()=>{
+ rulesPanel.hidden=false;
+ rulesPanel.scrollIntoView({behavior:'smooth',block:'start'});
 });
 
 function updateFees(){
  const game=document.getElementById('game').value;
  const category=document.getElementById('category').value;
  const tenChoice=document.querySelector('.fee-choice input[value="₹10"]').closest('.fee-choice');
- const hundredChoice=document.querySelector('.fee-choice input[value="₹100"]').closest('.fee-choice');
  const tenRadio=tenChoice.querySelector('input');
- const hundredRadio=hundredChoice.querySelector('input');
  const allowTen=(game==='Bermuda' && category==='Solo');
- const allowHundred=(game==='Clash Squad');
  tenChoice.hidden=!allowTen;
- hundredChoice.hidden=!allowHundred;
- if(!allowTen && tenRadio.checked) tenRadio.checked=false;
- if(!allowHundred && hundredRadio.checked) hundredRadio.checked=false;
- if(!document.querySelector('input[name="entryFee"]:checked')){
+ if(!allowTen && tenRadio.checked){
+   tenRadio.checked=false;
    document.querySelector('.fee-choice input[value="₹50"]').checked=true;
  }
  const selected=document.querySelector('input[name="entryFee"]:checked');
@@ -151,7 +137,6 @@ document.querySelectorAll('#categories .mode').forEach(el=>el.addEventListener('
  document.querySelectorAll('#categories .mode').forEach(x=>x.classList.remove('active'));el.classList.add('active');document.getElementById('category').value=el.dataset.category;updateFees();
 }));
 updateFees();
-showView('home');
 document.getElementById('booking').addEventListener('submit',e=>{
  e.preventDefault();
  const player=document.getElementById('player').value.trim();
